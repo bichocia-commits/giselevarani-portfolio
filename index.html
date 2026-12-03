@@ -1,0 +1,1297 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gisele Varani Andrade | Empresária e Gestão de Negócios</title>
+
+    <meta name="description" content="Conheça Gisele Varani Andrade, empresária há 23 anos, especialista em gestão de pequenos negócios, processos, finanças e estratégias empresariais baseadas em dados.">
+
+    <meta name="author" content="Gisele Varani Andrade">
+    <meta name="theme-color" content="#111111">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gisele Varani Andrade | Empresária">
+    <meta property="og:description" content="Gestão de pequenos negócios, estratégias empresariais e análise de dados.">
+    <meta property="og:image" content="https://SEU-PROJETO.vercel.app/img/perfil.jpg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* =========================
+           CONFIGURAÇÕES GERAIS
+        ========================= */
+
+        :root {
+            --accent: #CA8A04;
+            --accent-hover: #EAB308;
+            --orange: #F97316;
+
+            --bg: #111111;
+            --bg-secondary: #181818;
+            --card: #151515;
+
+            --text: #F5F5F5;
+            --text-secondary: #B8B8B8;
+
+            --border: #333333;
+            --header-bg: rgba(17, 17, 17, 0.94);
+
+            --container: 1100px;
+            --radius: 12px;
+
+            --transition: 0.25s ease;
+        }
+
+        [data-theme="light"] {
+            --bg: #FAFAF9;
+            --bg-secondary: #F1F1EF;
+            --card: #FFFFFF;
+
+            --text: #171717;
+            --text-secondary: #505050;
+
+            --border: #D8D8D8;
+            --header-bg: rgba(250, 250, 249, 0.94);
+
+            --accent: #8A5B00;
+            --accent-hover: #704900;
+            --orange: #C2410C;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            transition: background var(--transition), color var(--transition);
+            overflow-x: hidden;
+        }
+
+        body, button, a {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid var(--orange);
+            outline-offset: 4px;
+        }
+
+        .container {
+            width: min(100% - 40px, var(--container));
+            margin-inline: auto;
+        }
+
+        .section {
+            padding: 100px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--accent-hover);
+            font-size: 0.78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 14px;
+        }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.2;
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            margin-bottom: 20px;
+        }
+
+        .section-description {
+            color: var(--text-secondary);
+            max-width: 650px;
+            font-size: 1rem;
+        }
+
+        .accent {
+            color: var(--accent-hover);
+        }
+
+        /* =========================
+           BOTÕES
+        ========================= */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 23px;
+            border: 1px solid var(--accent);
+            border-radius: 7px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+            border-color: var(--accent-hover);
+            color: #171717;
+        }
+
+        .btn-outline {
+            color: var(--text);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: var(--accent);
+            color: #FFFFFF;
+        }
+
+        /* =========================
+           MENU FIXO
+        ========================= */
+
+        .header {
+            position: fixed;
+            inset: 0 0 auto;
+            z-index: 1000;
+            background: var(--header-bg);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .navbar {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .logo span {
+            color: var(--accent-hover);
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            font-size: 0.84rem;
+            font-weight: 500;
+            transition: color var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-hover);
+        }
+
+        .theme-toggle,
+        .menu-toggle {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            background: transparent;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .theme-toggle:hover,
+        .menu-toggle:hover {
+            border-color: var(--accent);
+            color: var(--accent-hover);
+        }
+
+        .menu-toggle {
+            display: none;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 130px 0 90px;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        .hero-location i {
+            color: var(--accent-hover);
+        }
+
+        .hero-name {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(2.8rem, 8vw, 6rem);
+            line-height: 1.08;
+            font-weight: 800;
+            letter-spacing: -3px;
+            margin-bottom: 18px;
+            overflow-wrap: break-word;
+        }
+
+        .hero-role {
+            color: var(--accent-hover);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        .hero-slogan {
+            max-width: 680px;
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            line-height: 1.35;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            color: var(--text-secondary);
+            max-width: 570px;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        /* =========================
+           SOBRE MIM
+        ========================= */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 70px;
+            align-items: start;
+        }
+
+        .about-text {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            line-height: 1.9;
+        }
+
+        .about-text p + p {
+            margin-top: 18px;
+        }
+
+        .about-highlight {
+            border-left: 3px solid var(--accent);
+            padding: 15px 20px;
+            margin-top: 25px;
+            color: var(--text);
+            background: var(--bg-secondary);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* =========================
+           HABILIDADES
+        ========================= */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .skill-group {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 30px;
+        }
+
+        .skill-group h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+        }
+
+        .skill-group h3 i {
+            color: var(--accent-hover);
+            margin-right: 10px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            padding: 7px 12px;
+            border-radius: 5px;
+            background: rgba(202, 138, 4, 0.13);
+            border: 1px solid rgba(202, 138, 4, 0.45);
+            color: var(--accent-hover);
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        .tag.orange {
+            background: rgba(249, 115, 22, 0.10);
+            border-color: rgba(249, 115, 22, 0.45);
+            color: var(--orange);
+        }
+
+        /* =========================
+           PROJETOS
+        ========================= */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .project-card {
+            min-width: 0;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: var(--card);
+            transition: border-color var(--transition);
+        }
+
+        .project-card:hover {
+            border-color: var(--accent);
+        }
+
+        .project-image {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            background: var(--bg-secondary);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content h3 {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+
+        .project-content p {
+            color: var(--text-secondary);
+            font-size: 0.92rem;
+            margin-bottom: 20px;
+        }
+
+        .project-content .tags {
+            margin-bottom: 23px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--accent-hover);
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .project-link:hover {
+            color: var(--orange);
+        }
+
+        /* =========================
+           CERTIFICADOS
+        ========================= */
+
+        .certificates-list {
+            margin-top: 35px;
+            border-top: 1px solid var(--border);
+        }
+
+        .certificate {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 23px 5px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .certificate-info {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .certificate-icon {
+            width: 45px;
+            height: 45px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--accent-hover);
+        }
+
+        .certificate h3 {
+            font-size: 0.98rem;
+            font-weight: 600;
+        }
+
+        .certificate p {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .certificate-year {
+            color: var(--accent-hover);
+            font-size: 0.9rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           CONTATO
+        ========================= */
+
+        .contact-section {
+            text-align: center;
+        }
+
+        .contact-section .section-description {
+            margin: 0 auto;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 45px auto 30px;
+            max-width: 850px;
+        }
+
+        .contact-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            padding: 25px 15px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            transition: border-color var(--transition), transform var(--transition);
+        }
+
+        .contact-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .contact-card i {
+            font-size: 1.6rem;
+            color: var(--accent-hover);
+        }
+
+        .contact-card strong {
+            font-size: 0.95rem;
+        }
+
+        .contact-card span {
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            overflow-wrap: anywhere;
+        }
+
+        .resume-button {
+            margin-top: 15px;
+        }
+
+        /* =========================
+           RODAPÉ
+        ========================= */
+
+        .footer {
+            padding: 28px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .back-top {
+            color: var(--accent-hover);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-top:hover {
+            color: var(--orange);
+        }
+
+        /* =========================
+           RESPONSIVIDADE
+        ========================= */
+
+        @media (min-width: 1200px) {
+            .projects-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 850px) {
+            .nav-links {
+                gap: 14px;
+            }
+
+            .nav-links a {
+                font-size: 0.77rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .section {
+                padding: 75px 0;
+            }
+
+            .navbar {
+                min-height: 68px;
+            }
+
+            .menu-toggle {
+                display: grid;
+            }
+
+            .nav-right {
+                gap: 10px;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 68px;
+                left: 0;
+                right: 0;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 10px 20px 20px;
+                background: var(--bg);
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li a {
+                display: block;
+                padding: 12px 5px;
+                font-size: 0.95rem;
+            }
+
+            .hero {
+                min-height: 90vh;
+                padding-top: 120px;
+            }
+
+            .hero-name {
+                letter-spacing: -2px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+
+            .contact-card {
+                flex-direction: row;
+                justify-content: flex-start;
+                text-align: left;
+                padding: 17px 20px;
+            }
+
+            .contact-card i {
+                width: 30px;
+                text-align: center;
+            }
+
+            .contact-card span {
+                margin-left: auto;
+                text-align: right;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                width: min(100% - 30px, var(--container));
+            }
+
+            .hero-name {
+                font-size: clamp(2.5rem, 12vw, 3.5rem);
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .skill-group {
+                padding: 22px;
+            }
+
+            .certificate {
+                align-items: flex-start;
+            }
+
+            .certificate-info {
+                gap: 12px;
+            }
+
+            .certificate-year {
+                font-size: 0.8rem;
+            }
+
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .contact-card {
+                flex-wrap: wrap;
+            }
+
+            .contact-card span {
+                margin-left: 42px;
+                width: 100%;
+                text-align: left;
+            }
+        }
+
+        /* =========================
+           MOVIMENTO ACESSÍVEL
+        ========================= */
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#inicio" class="logo" aria-label="Voltar ao início">
+                Gisele <span>Varani.</span>
+            </a>
+
+            <nav class="nav-right" aria-label="Navegação principal">
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#certificados">Certificados</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+
+                <button class="theme-toggle" id="themeToggle"
+                    type="button" aria-label="Alternar para tema claro"
+                    title="Alternar tema">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle"
+                    type="button" aria-label="Abrir menu"
+                    aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div class="hero-location">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    Campinas – SP, Brasil
+                </div>
+
+                <h1 class="hero-name">
+                    Gisele Varani Andrade<span class="accent">.</span>
+                </h1>
+
+                <p class="hero-role">
+                    Empresária | Gestão de Pequenos Negócios
+                </p>
+
+                <h2 class="hero-slogan">
+                    Empresa Lucrativa – Aprenda gestão sem complicação!
+                </h2>
+
+                <p class="hero-description">
+                    Experiência em gestão empresarial, desenvolvimento
+                    de processos e estratégias para pequenos negócios.
+                    Uma gestão mais eficiente, organizada e orientada
+                    por dados.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contato" class="btn btn-primary">
+                        <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                        Fale comigo
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section class="section" id="sobre">
+            <div class="container about-grid">
+
+                <div>
+                    <span class="section-label">Conheça minha trajetória</span>
+                    <h2 class="section-title">
+                        Sobre <span class="accent">mim.</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+
+                    <p>
+                        Sou empresária há 23 anos e ajudo donos de
+                        pequenos negócios a desenvolver uma gestão
+                        mais eficiente e lucrativa.
+                    </p>
+
+                    <p>
+                        Minha atuação envolve diferentes áreas da
+                        administração empresarial, como atendimento
+                        ao cliente, gestão de pessoas, processos,
+                        rotinas administrativas e gestão financeira.
+                    </p>
+
+                    <p>
+                        Acredito que uma empresa bem administrada
+                        precisa de organização, planejamento e
+                        decisões fundamentadas em informações.
+                    </p>
+
+                    <div class="about-highlight">
+                        Meu propósito é tornar a gestão empresarial
+                        mais simples, prática e acessível aos pequenos
+                        empreendedores.
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section" id="habilidades">
+            <div class="container">
+
+                <span class="section-label">Conhecimentos e competências</span>
+
+                <h2 class="section-title">
+                    Minhas <span class="accent">habilidades.</span>
+                </h2>
+
+                <p class="section-description">
+                    Competências desenvolvidas na prática empresarial,
+                    combinando gestão, análise e visão estratégica.
+                </p>
+
+                <div class="skills-grid">
+
+                    <div class="skill-group">
+                        <h3>
+                            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                            Técnicas e ferramentas
+                        </h3>
+
+                        <div class="tags">
+                            <span class="tag">Diagnóstico empresarial</span>
+                            <span class="tag">Plano de ação</span>
+                            <span class="tag">Estratégias baseadas em dados</span>
+                            <span class="tag">Power BI</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>
+                            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                            Gestão e competências
+                        </h3>
+
+                        <div class="tags">
+                            <span class="tag orange">Gestão de atendimento</span>
+                            <span class="tag orange">Gestão de pessoas</span>
+                            <span class="tag orange">Gestão de processos</span>
+                            <span class="tag orange">Gestão administrativa</span>
+                            <span class="tag orange">Gestão financeira</span>
+                            <span class="tag orange">Visão estratégica</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section" id="projetos">
+            <div class="container">
+
+                <span class="section-label">Experiência aplicada</span>
+
+                <h2 class="section-title">
+                    Meus <span class="accent">projetos.</span>
+                </h2>
+
+                <p class="section-description">
+                    Projetos que conectam gestão empresarial,
+                    análise de informações e tomada de decisão.
+                </p>
+
+                <div class="projects-grid">
+
+                    <!-- PROJETO 1 -->
+                    <article class="project-card">
+
+                        <img
+                            src="img/projeto1.png"
+                            alt="Dashboard de análise de dados para gestão de condomínio e viabilidade de loja de produtos pet"
+                            class="project-image"
+                            loading="lazy"
+                        >
+
+                        <div class="project-content">
+
+                            <h3>Gestão de condomínio</h3>
+
+                            <p>
+                                Analisei os dados de um condomínio
+                                com o objetivo de avaliar a viabilidade
+                                de implantação de uma loja de venda
+                                de produtos pet.
+                            </p>
+
+                            <div class="tags">
+                                <span class="tag">Power BI</span>
+                                <span class="tag orange">Análise de dados</span>
+                                <span class="tag">Viabilidade</span>
+                            </div>
+
+                            <a
+                                href="https://cond-palmares-dash.vercel.app/#p1"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="project-link"
+                                aria-label="Ver projeto Gestão de condomínio em nova aba"
+                            >
+                                Ver projeto
+                                <i class="fa-solid fa-arrow-up-right-from-square"
+                                    aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICADOS -->
+        <section class="section" id="certificados">
+            <div class="container">
+
+                <span class="section-label">Formação complementar</span>
+
+                <h2 class="section-title">
+                    Meus <span class="accent">certificados.</span>
+                </h2>
+
+                <p class="section-description">
+                    Cursos e conhecimentos complementares em
+                    gestão empresarial e finanças.
+                </p>
+
+                <div class="certificates-list">
+
+                    <article class="certificate">
+                        <div class="certificate-info">
+                            <div class="certificate-icon">
+                                <i class="fa-solid fa-award" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Gestão empresarial</h3>
+                                <p>Sebrae</p>
+                            </div>
+                        </div>
+
+                        <span class="certificate-year">2016</span>
+                    </article>
+
+                    <article class="certificate">
+                        <div class="certificate-info">
+                            <div class="certificate-icon">
+                                <i class="fa-solid fa-coins" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Prática de finanças</h3>
+                                <p>Fundação Bradesco</p>
+                            </div>
+                        </div>
+
+                        <span class="certificate-year">2025</span>
+                    </article>
+
+                    <article class="certificate">
+                        <div class="certificate-info">
+                            <div class="certificate-icon">
+                                <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
+                            </div>
+
+                            <div>
+                                <h3>Gestão financeira</h3>
+                                <p>Sebrae</p>
+                            </div>
+                        </div>
+
+                        <span class="certificate-year">2015</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section class="section contact-section" id="contato">
+            <div class="container">
+
+                <span class="section-label">Entre em contato</span>
+
+                <h2 class="section-title">
+                    Vamos <span class="accent">conversar?</span>
+                </h2>
+
+                <p class="section-description">
+                    Será um prazer conversar sobre gestão empresarial,
+                    projetos e oportunidades de colaboração.
+                </p>
+
+                <div class="contact-grid">
+
+                    <a
+                        href="mailto:varanigisele@gmail.com"
+                        class="contact-card"
+                        aria-label="Enviar e-mail para Gisele"
+                    >
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <strong>E-mail</strong>
+                        <span>varanigisele@gmail.com</span>
+                    </a>
+
+                    <a
+                        href="https://wa.me/5519988229719"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card"
+                        aria-label="Conversar pelo WhatsApp em nova aba"
+                    >
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <strong>WhatsApp</strong>
+                        <span>19 98822-9719</span>
+                    </a>
+
+                    <a
+                        href="https://instagram.com/giselevarani"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-card"
+                        aria-label="Visitar Instagram profissional em nova aba"
+                    >
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        <strong>Instagram</strong>
+                        <span>@giselevarani</span>
+                    </a>
+
+                </div>
+
+                <a href="curriculo.pdf" download class="btn btn-primary resume-button">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                    Baixar currículo
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <p>
+                © 2026 Gisele Varani Andrade
+            </p>
+
+            <a href="#inicio" class="back-top">
+                Voltar ao topo
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+            </a>
+
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        /* =========================
+           MENU MOBILE
+        ========================= */
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => {
+
+            const isOpen = navLinks.classList.toggle('active');
+
+            menuToggle.setAttribute('aria-expanded', isOpen);
+            menuToggle.setAttribute(
+                'aria-label',
+                isOpen ? 'Fechar menu' : 'Abrir menu'
+            );
+
+            menuToggle.innerHTML = isOpen
+                ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
+                : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+
+        });
+
+        // Fecha o menu após clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+
+            link.addEventListener('click', () => {
+
+                navLinks.classList.remove('active');
+
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Abrir menu');
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+
+            });
+
+        });
+
+        // Fecha o menu com a tecla ESC
+        document.addEventListener('keydown', event => {
+
+            if (event.key === 'Escape') {
+
+                navLinks.classList.remove('active');
+
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Abrir menu');
+
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+
+            }
+
+        });
+
+
+        /* =========================
+           ALTERNÂNCIA DE TEMA
+        ========================= */
+
+        const themeToggle = document.getElementById('themeToggle');
+        const body = document.body;
+
+        // Recupera tema salvo ou usa escuro como padrão
+        const savedTheme = localStorage.getItem('gisele-theme') || 'dark';
+
+        body.setAttribute('data-theme', savedTheme);
+
+        function updateThemeButton(theme) {
+
+            if (theme === 'dark') {
+
+                themeToggle.innerHTML =
+                    '<i class="fa-solid fa-sun" aria-hidden="true"></i>';
+
+                themeToggle.setAttribute(
+                    'aria-label',
+                    'Alternar para tema claro'
+                );
+
+                themeToggle.setAttribute('title', 'Ativar tema claro');
+
+            } else {
+
+                themeToggle.innerHTML =
+                    '<i class="fa-solid fa-moon" aria-hidden="true"></i>';
+
+                themeToggle.setAttribute(
+                    'aria-label',
+                    'Alternar para tema escuro'
+                );
+
+                themeToggle.setAttribute('title', 'Ativar tema escuro');
+
+            }
+
+        }
+
+        updateThemeButton(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+
+            const currentTheme = body.getAttribute('data-theme');
+
+            const newTheme =
+                currentTheme === 'dark' ? 'light' : 'dark';
+
+            body.setAttribute('data-theme', newTheme);
+
+            localStorage.setItem('gisele-theme', newTheme);
+
+            updateThemeButton(newTheme);
+
+        });
+
+    </script>
+
+</body>
+</html>
